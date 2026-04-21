@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>22апрель</title>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Crimson+Text:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Crimson Text', serif;
+            background: linear-gradient(135deg, #ffffff 0%, #ffe6f0 50%, #ffb6c1 100%);
+            height: 100vh;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 1.5em;
+            color: #ff6b9d;
+            animation: float 10s ease-in-out infinite;
+            text-shadow: 1px 1px 2px rgba(255,107,157,0.3);
+            filter: drop-shadow(0 0 3px rgba(255,107,157,0.2));
+            opacity: 0.8;
+        }
+
+        .heart:nth-child(1) { top: 10%; left: 20%; animation-delay: 0s; font-size: 1.2em; }
+        .heart:nth-child(2) { top: 30%; left: 70%; animation-delay: 1s; font-size: 1.8em; }
+        .heart:nth-child(3) { top: 50%; left: 10%; animation-delay: 2s; font-size: 1.3em; }
+        .heart:nth-child(4) { top: 70%; left: 80%; animation-delay: 3s; font-size: 2em; }
+        .heart:nth-child(5) { top: 20%; left: 50%; animation-delay: 4s; font-size: 1.5em; }
+        .heart:nth-child(6) { top: 60%; left: 30%; animation-delay: 5s; font-size: 1em; }
+        .heart:nth-child(7) { top: 40%; left: 90%; animation-delay: 6s; font-size: 1.7em; }
+        .heart:nth-child(8) { top: 80%; left: 40%; animation-delay: 7s; font-size: 1.4em; }
+        .heart:nth-child(9) { top: 15%; left: 85%; animation-delay: 8s; font-size: 1.6em; }
+        .heart:nth-child(10) { top: 65%; left: 60%; animation-delay: 9s; font-size: 1.1em; }
+        .heart:nth-child(11) { top: 25%; left: 5%; animation-delay: 10s; font-size: 1.9em; }
+        .heart:nth-child(12) { top: 55%; left: 95%; animation-delay: 11s; font-size: 1.3em; }
+        .heart:nth-child(13) { top: 35%; left: 35%; animation-delay: 12s; font-size: 1.7em; }
+        .heart:nth-child(14) { top: 75%; left: 15%; animation-delay: 13s; font-size: 1.2em; }
+        .heart:nth-child(15) { top: 5%; left: 75%; animation-delay: 14s; font-size: 1.8em; }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(5deg); }
+        }
+
+        .center-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+            color: #333;
+            font-size: 2em;
+            z-index: 1;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .center-text h1 {
+            font-family: 'Great Vibes', cursive;
+            font-weight: 400;
+            margin-bottom: 20px;
+            font-size: 1.5em;
+        }
+
+        .center-text p {
+            font-size: 0.7em;
+            line-height: 1.4;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .signature {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            font-family: 'Great Vibes', cursive;
+            font-size: 1.2em;
+            color: #ff6b9d;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+            z-index: 2;
+        }
+
+        .footer {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-family: 'Great Vibes', cursive;
+            font-size: 1.2em;
+            color: #ff6b9d;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+            text-align: center;
+            z-index: 2;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                height: auto;
+                overflow-y: auto;
+                padding: 20px;
+            }
+
+            .center-text {
+                position: static;
+                transform: none;
+                font-size: 1.5em;
+                margin-top: 50px;
+            }
+
+            .center-text h1 {
+                font-size: 1.2em;
+            }
+
+            .center-text p {
+                font-size: 0.8em;
+                max-width: 100%;
+            }
+
+            .heart {
+                font-size: 1em;
+            }
+
+            .signature {
+                position: static;
+                text-align: right;
+                margin-bottom: 20px;
+                font-size: 1em;
+            }
+
+            .footer {
+                position: static;
+                transform: none;
+                margin-top: 50px;
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="center-text">
+        <h1>💖 Поздравляю с шестой годовщиной любовь моя! 💖</h1>
+        <p>
+            В комнате, полной искусства,<br>
+            Я все равно смотрела бы на тебя.<br>
+            Была бы рядом без лишнего беспутства,<br>
+            И восхищалась бы тобой, милая моя.<br><br>
+            Я жажду вдыхать аромат волос<br>
+            И прикасаться к бархатной руке,<br>
+            Мерещится повсюду голос твой,<br>
+            Но, увы, сижу в тревожной тишине.<br><br>
+            Трепетно сберегу я эти чувства,<br>
+            За робость злостно упрекая себя,<br>
+            В комнате, полной искусства,<br>
+            Я все равно смотрела бы на тебя.
+        </p>
+    </div>
+
+    <div class="signature">
+        от С для С
+    </div>
+
+    <div class="footer">
+        Люблю тебя безмерно. Навечно твоя С
+    </div>
+
+    <div class="heart">❤️</div>
+    <div class="heart">❤️</div>
+    <div class="heart">❤️</div>
+    <div class="heart">❤️</div>
+    <div class="heart">❤️</div>
+    <div class="heart">❤️</div>
+    <div class="heart">❤️</div>
+    <div class="heart">❤️</div>
+    <div class="heart">❤️</div>
+    <div class="heart">❤️</div>
+    <div class="heart">❤️</div>
+    <div class="heart">❤️</div>
+    <div class="heart">❤️</div>
+    <div class="heart">❤️</div>
+    <div class="heart">❤️</div>
+</body>
+</html></content>
+<parameter name="filePath">
